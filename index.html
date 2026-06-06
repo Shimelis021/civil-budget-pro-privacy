@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Civil Budget Pro — Privacy Policy</title>
+  <style>
+    :root {
+      --navy:   #0D1B3E;
+      --blue:   #1B3A6B;
+      --gold:   #FFB300;
+      --text:   #1a1a2e;
+      --muted:  #5a6070;
+      --border: #e2e8f0;
+      --bg:     #f8fafc;
+      --card:   #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI',
+                   Roboto, 'Helvetica Neue', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+      color: #fff;
+      padding: 56px 24px 48px;
+      text-align: center;
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .logo-icon {
+      width: 56px; height: 56px;
+      background: var(--gold);
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 26px;
+    }
+    .logo-text { font-size: 22px; font-weight: 800; letter-spacing: 0.5px; }
+    .logo-sub  { font-size: 12px; opacity: 0.7; letter-spacing: 1.5px;
+                 text-transform: uppercase; margin-top: 2px; }
+    header h1  { font-size: 32px; font-weight: 800; margin-bottom: 8px; }
+    header p   { font-size: 15px; opacity: 0.75; max-width: 520px; margin: 0 auto; }
+    .badge {
+      display: inline-block; margin-top: 18px;
+      background: rgba(255,179,0,0.2);
+      border: 1px solid rgba(255,179,0,0.5);
+      color: var(--gold); font-size: 12px; font-weight: 700;
+      padding: 5px 14px; border-radius: 20px;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── Layout ── */
+    .container { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+
+    /* ── TOC ── */
+    .toc {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 40px;
+    }
+    .toc h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 1px;
+               color: var(--muted); margin-bottom: 12px; }
+    .toc ol  { padding-left: 20px; }
+    .toc li  { margin: 6px 0; }
+    .toc a   { color: var(--blue); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .toc a:hover { text-decoration: underline; }
+
+    /* ── Sections ── */
+    section { margin-bottom: 40px; }
+    section h2 {
+      font-size: 20px; font-weight: 800; color: var(--navy);
+      margin-bottom: 14px; padding-bottom: 10px;
+      border-bottom: 2px solid var(--border);
+      display: flex; align-items: center; gap: 10px;
+    }
+    section h2 .sec-num {
+      background: var(--navy); color: #fff;
+      width: 28px; height: 28px; border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 800; flex-shrink: 0;
+    }
+    p { margin-bottom: 14px; font-size: 15px; color: var(--text); }
+    ul, ol { padding-left: 22px; margin-bottom: 14px; }
+    li { margin: 7px 0; font-size: 15px; }
+
+    /* ── Info boxes ── */
+    .box {
+      border-radius: 10px; padding: 16px 20px; margin: 18px 0;
+      font-size: 14px;
+    }
+    .box-green  { background: #f0fdf4; border: 1px solid #86efac; color: #14532d; }
+    .box-blue   { background: #eff6ff; border: 1px solid #93c5fd; color: #1e3a5f; }
+    .box-orange { background: #fff7ed; border: 1px solid #fdba74; color: #7c2d12; }
+    .box-red    { background: #fef2f2; border: 1px solid #fca5a5; color: #7f1d1d; }
+    .box strong { display: block; margin-bottom: 4px; font-size: 13px;
+                  text-transform: uppercase; letter-spacing: 0.5px; }
+
+    /* ── Data table ── */
+    .data-table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 14px; }
+    .data-table th {
+      background: var(--navy); color: #fff;
+      padding: 10px 14px; text-align: left; font-size: 12px;
+      text-transform: uppercase; letter-spacing: 0.5px;
+    }
+    .data-table th:first-child { border-radius: 8px 0 0 0; }
+    .data-table th:last-child  { border-radius: 0 8px 0 0; }
+    .data-table td {
+      padding: 10px 14px; border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .data-table tr:last-child td { border-bottom: none; }
+    .data-table tr:nth-child(even) td { background: #f8fafc; }
+    .tag {
+      display: inline-block; padding: 2px 8px; border-radius: 4px;
+      font-size: 11px; font-weight: 700; margin: 1px;
+    }
+    .tag-no  { background: #dcfce7; color: #15803d; }
+    .tag-yes { background: #fee2e2; color: #b91c1c; }
+    .tag-opt { background: #fef9c3; color: #854d0e; }
+
+    /* ── Footer ── */
+    footer {
+      background: var(--navy); color: rgba(255,255,255,0.65);
+      text-align: center; padding: 32px 24px;
+      font-size: 13px;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+    footer strong { color: #fff; }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      header h1 { font-size: 24px; }
+      header { padding: 40px 16px 36px; }
+      .container { padding: 32px 16px 60px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══ HEADER ════════════════════════════════════════════ -->
+<header>
+  <div class="logo">
+    <div class="logo-icon">🏗️</div>
+    <div>
+      <div class="logo-text">Civil Budget Pro</div>
+      <div class="logo-sub">Engineering &amp; Quantity Surveying</div>
+    </div>
+  </div>
+  <h1>Privacy Policy</h1>
+  <p>We respect your privacy. This policy explains how Civil Budget Pro
+     handles your data — in plain language.</p>
+  <span class="badge">Last updated: June 2025 · Version 1.0</span>
+</header>
+
+<!-- ═══ CONTENT ══════════════════════════════════════════ -->
+<div class="container">
+
+  <!-- Quick summary box -->
+  <div class="box box-green">
+    <strong>✅ Privacy-First Summary</strong>
+    Civil Budget Pro is a <strong>fully offline app</strong>. All your project data —
+    BOQ, labor, equipment, reports — is stored <strong>only on your device</strong>.
+    We do not operate servers, do not have user accounts, and do not
+    transmit your project data anywhere. The only external service used is
+    Google AdMob for advertising, which may collect advertising identifiers.
+  </div>
+
+  <!-- Table of Contents -->
+  <div class="toc">
+    <h3>Table of Contents</h3>
+    <ol>
+      <li><a href="#s1">Information We Collect</a></li>
+      <li><a href="#s2">How We Use Your Information</a></li>
+      <li><a href="#s3">Data Storage &amp; Security</a></li>
+      <li><a href="#s4">Third-Party Services (Google AdMob)</a></li>
+      <li><a href="#s5">Permissions We Request</a></li>
+      <li><a href="#s6">Children's Privacy</a></li>
+      <li><a href="#s7">Your Rights &amp; Data Deletion</a></li>
+      <li><a href="#s8">Changes to This Policy</a></li>
+      <li><a href="#s9">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <!-- ── 1. What We Collect ──────────────────────────────── -->
+  <section id="s1">
+    <h2><span class="sec-num">1</span> Information We Collect</h2>
+
+    <p>Civil Budget Pro collects the following categories of information:</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Data Type</th>
+          <th>Example</th>
+          <th>Who Collects It</th>
+          <th>Leaves Device?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Project Data</strong></td>
+          <td>Project names, BOQ items, labor records, equipment costs, financial summaries</td>
+          <td>Civil Budget Pro (you)</td>
+          <td><span class="tag tag-no">Never</span></td>
+        </tr>
+        <tr>
+          <td><strong>App Settings</strong></td>
+          <td>Currency, language, VAT rate, theme preference</td>
+          <td>Civil Budget Pro</td>
+          <td><span class="tag tag-no">Never</span></td>
+        </tr>
+        <tr>
+          <td><strong>Advertising ID</strong></td>
+          <td>Android Advertising ID (AAID) — a resettable identifier</td>
+          <td>Google AdMob SDK</td>
+          <td><span class="tag tag-yes">Yes — to Google</span></td>
+        </tr>
+        <tr>
+          <td><strong>Ad Interaction Data</strong></td>
+          <td>Which ads were shown, tapped; approximate usage signals</td>
+          <td>Google AdMob SDK</td>
+          <td><span class="tag tag-yes">Yes — to Google</span></td>
+        </tr>
+        <tr>
+          <td><strong>Crash Reports</strong></td>
+          <td>None — no crash reporting SDK is integrated</td>
+          <td>—</td>
+          <td><span class="tag tag-no">Never</span></td>
+        </tr>
+        <tr>
+          <td><strong>Analytics</strong></td>
+          <td>None — no analytics SDK is integrated</td>
+          <td>—</td>
+          <td><span class="tag tag-no">Never</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="box box-blue">
+      <strong>ℹ️ Note on Project Data</strong>
+      Your engineering projects, financial figures, client names, and all
+      BOQ/labor/equipment records are stored exclusively in an encrypted
+      local database (Hive) on your device. Anthropic, the app developer,
+      and any third party never have access to this data.
+    </div>
+  </section>
+
+  <!-- ── 2. How We Use It ───────────────────────────────── -->
+  <section id="s2">
+    <h2><span class="sec-num">2</span> How We Use Your Information</h2>
+    <ul>
+      <li><strong>Project data</strong> is used solely to display, calculate, and generate reports within the app. It is never processed outside your device.</li>
+      <li><strong>App settings</strong> are used to personalise your experience (currency, language, theme).</li>
+      <li><strong>Advertising identifiers</strong> are used by Google AdMob to serve relevant ads and measure ad performance. Civil Budget Pro does not use this data for any other purpose.</li>
+    </ul>
+    <p>We do not sell, rent, trade, or otherwise share your personal information with any party other than as described in Section 4 (AdMob).</p>
+  </section>
+
+  <!-- ── 3. Data Storage ────────────────────────────────── -->
+  <section id="s3">
+    <h2><span class="sec-num">3</span> Data Storage &amp; Security</h2>
+
+    <table class="data-table">
+      <thead>
+        <tr><th>Property</th><th>Detail</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Storage location</strong></td>
+          <td>On-device only (Android internal storage). Never on cloud servers.</td>
+        </tr>
+        <tr>
+          <td><strong>Database</strong></td>
+          <td>Hive (NoSQL key-value store, encrypted AES-256 with device key)</td>
+        </tr>
+        <tr>
+          <td><strong>Internet requirement</strong></td>
+          <td>Not required for any core feature. Internet is used only by the AdMob SDK to serve ads.</td>
+        </tr>
+        <tr>
+          <td><strong>Backup</strong></td>
+          <td>Android Auto Backup may include app data in your Google Account backup if enabled in your device settings. This is controlled by you, not by us.</td>
+        </tr>
+        <tr>
+          <td><strong>Data retention</strong></td>
+          <td>Data is retained until you manually delete projects or uninstall the app.</td>
+        </tr>
+        <tr>
+          <td><strong>Exported files</strong></td>
+          <td>PDF and Excel reports generated by the app are saved to your device's Documents folder. You control these files.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ── 4. AdMob ───────────────────────────────────────── -->
+  <section id="s4">
+    <h2><span class="sec-num">4</span> Third-Party Services — Google AdMob</h2>
+
+    <p>Civil Budget Pro uses <strong>Google AdMob</strong> (operated by Google LLC) to
+       display advertisements. AdMob operates independently and is subject to
+       Google's own privacy policy.</p>
+
+    <div class="box box-orange">
+      <strong>⚠️ What AdMob collects (on behalf of Google, not us)</strong>
+      <ul style="margin-top:8px;">
+        <li>Android Advertising ID (AAID) — a resettable device identifier</li>
+        <li>Approximate location (country/region level, derived from IP address)</li>
+        <li>App usage signals used for ad targeting and measurement</li>
+        <li>Ad interaction events (impressions, clicks)</li>
+      </ul>
+    </div>
+
+    <p><strong>How to opt out of personalised ads:</strong></p>
+    <ol>
+      <li>Open your device <strong>Settings</strong></li>
+      <li>Tap <strong>Google → Ads</strong></li>
+      <li>Tap <strong>"Delete advertising ID"</strong> (Android 12+) or
+          enable <strong>"Opt out of Ads Personalization"</strong></li>
+    </ol>
+
+    <p>For full details on how Google processes this data, please review:
+       <br/>
+       <a href="https://policies.google.com/privacy" target="_blank" style="color:#1B3A6B;font-weight:600;">
+         Google Privacy Policy →
+       </a>
+       &nbsp;&nbsp;
+       <a href="https://support.google.com/admob/answer/6128543" target="_blank" style="color:#1B3A6B;font-weight:600;">
+         AdMob Data Collection →
+       </a>
+    </p>
+
+    <p>No other third-party SDKs or services are integrated in this app
+       (no analytics, no crash reporting, no social logins).</p>
+  </section>
+
+  <!-- ── 5. Permissions ─────────────────────────────────── -->
+  <section id="s5">
+    <h2><span class="sec-num">5</span> Permissions We Request</h2>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Permission</th>
+          <th>Why It Is Needed</th>
+          <th>Without It</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>INTERNET</strong></td>
+          <td>Required by the Google AdMob SDK to fetch and display ads</td>
+          <td>Ads will not load; all other features work normally</td>
+        </tr>
+        <tr>
+          <td><strong>WRITE_EXTERNAL_STORAGE</strong><br/><small>(Android ≤ 12 only)</small></td>
+          <td>To save exported PDF and Excel reports to your Downloads / Documents folder</td>
+          <td>Reports can still be shared via the Share sheet but not saved directly to storage</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="box box-green">
+      <strong>✅ Permissions We Do NOT Request</strong>
+      Camera, Microphone, Location, Contacts, Phone, Biometrics, SMS.
+      Civil Budget Pro has no need for any of these.
+    </div>
+  </section>
+
+  <!-- ── 6. Children ───────────────────────────────────────── -->
+  <section id="s6">
+    <h2><span class="sec-num">6</span> Children's Privacy</h2>
+    <p>Civil Budget Pro is designed for <strong>professional use</strong> by civil
+       engineers, quantity surveyors, contractors, and construction professionals.
+       It is <strong>not directed at children under the age of 13</strong> (or the
+       applicable minimum age in your country).</p>
+    <p>We do not knowingly collect personal information from children.
+       If you are a parent or guardian and believe your child has used this app,
+       please contact us at the address below and we will take appropriate action.</p>
+  </section>
+
+  <!-- ── 7. Your Rights ──────────────────────────────────── -->
+  <section id="s7">
+    <h2><span class="sec-num">7</span> Your Rights &amp; Data Deletion</h2>
+
+    <p>Because all data is stored on your device, you have full control:</p>
+    <ul>
+      <li><strong>Access</strong> — All your data is visible within the app at all times.</li>
+      <li><strong>Correction</strong> — Edit any project, BOQ item, labor record, or equipment record directly in the app.</li>
+      <li><strong>Deletion</strong> — Delete individual items or entire projects from within the app. To delete all data permanently, uninstall the app.</li>
+      <li><strong>Portability</strong> — Export your data at any time as a PDF report or Excel spreadsheet using the Reports module.</li>
+      <li><strong>Ad ID reset</strong> — Reset or delete your Android Advertising ID at any time via device Settings to stop personalised ads.</li>
+    </ul>
+
+    <div class="box box-blue">
+      <strong>ℹ️ GDPR / CCPA Note</strong>
+      Since Civil Budget Pro does not collect, process, or store personal data
+      on external servers, most GDPR/CCPA data subject rights (right to erasure,
+      portability, etc.) are exercised entirely on your own device. For
+      advertising-related data rights, please contact Google directly.
+    </div>
+  </section>
+
+  <!-- ── 8. Changes ────────────────────────────────────────── -->
+  <section id="s8">
+    <h2><span class="sec-num">8</span> Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we do, we will:</p>
+    <ul>
+      <li>Update the "Last updated" date at the top of this page</li>
+      <li>Update the in-app policy text in Settings → Privacy Policy</li>
+      <li>Increment the app version number in the Play Store listing</li>
+    </ul>
+    <p>Continued use of the app after changes constitutes acceptance of the
+       updated policy. We encourage you to review this page periodically.</p>
+  </section>
+
+  <!-- ── 9. Contact ────────────────────────────────────────── -->
+  <section id="s9">
+    <h2><span class="sec-num">9</span> Contact Us</h2>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy
+       or your data, please contact us:</p>
+
+    <div class="box box-blue">
+      <strong>📧 Contact Information</strong>
+      <strong>Email:</strong> support@civilbudgetpro.com<br/>
+      <strong>App:</strong> Civil Budget Pro — Android<br/>
+      <strong>Response time:</strong> We aim to respond within 5 business days.
+    </div>
+
+    <p>This privacy policy is effective as of <strong>June 2025</strong> and applies
+       to version <strong>1.0.0</strong> and later of Civil Budget Pro.</p>
+  </section>
+
+</div><!-- /container -->
+
+<!-- ═══ FOOTER ════════════════════════════════════════════ -->
+<footer>
+  <p>
+    <strong>Civil Budget Pro</strong> &nbsp;·&nbsp;
+    Engineering &amp; Quantity Surveying App &nbsp;·&nbsp;
+    <a href="mailto:support@civilbudgetpro.com">support@civilbudgetpro.com</a>
+  </p>
+  <p style="margin-top:8px;">
+    © 2025 Civil Budget Pro. All rights reserved.
+    &nbsp;·&nbsp;
+    <a href="#top">Back to top ↑</a>
+  </p>
+</footer>
+
+</body>
+</html>
